@@ -20,7 +20,7 @@ const DashboardPage = () => {
     useEffect(() => {
         const fetchData = async () => {
             try {
-                const response = await axios.get('http://localhost:8080/api/matches');
+                const response = await axios.get('http://ec2-51-21-224-184.eu-north-1.compute.amazonaws.com/api/matches');
                 setLiveScores(response.data); // Assuming live matches are part of the response
                 setUpcomingMatches(response.data); // Assuming upcoming matches are part of the response
             } catch (error) {

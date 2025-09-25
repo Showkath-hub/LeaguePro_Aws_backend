@@ -18,7 +18,7 @@ const [matches, setMatches] = useState([]);
 useEffect(() => {
     const fetchMatches = async () => {
         try {
-            const response = await axios.get('http://localhost:8080/api/matches'); // Replace with your backend API URL
+            const response = await axios.get('http://ec2-51-21-224-184.eu-north-1.compute.amazonaws.com/api/matches'); // Replace with your backend API URL
             const formattedMatches = response.data.map(match => ({
                 date: new Date(match.matchDate).toLocaleDateString(),
                 time: new Date(match.matchDate).toLocaleTimeString(),
